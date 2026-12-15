@@ -1,5 +1,7 @@
 # Validation — 12 October 2026
 
+**Reading this record:** the fixture results below describe the initial October validation, with maintenance updates noted separately. Subsequent real-performance processing, full-body Jeru integration and PICO installation are summarized in the [research and development report](docs/RESEARCH_AND_DEVELOPMENT.md). Fourteen source tests passed again on the December 2026 publication copy. No new GPU benchmark or wearer assessment was performed for publication. The initial fixture's successful facial tracking does not imply facial detection in the later full-body recording, which had zero face coverage.
+
 16 October maintenance: fourteen automated tests passed, including locked Windows progress-file replacement and failed progress-write regression checks. SAM progress reporting is advisory: a transient file access error skips that update and retries on the next frame instead of terminating inference. The installed external worker and both download archives include the fix.
 
 - Twelve automated tests passed: fixed bone lengths, arm/finger rotation preservation, BVH reconstruction, glTF buffers/channels, quaternion normalization, loop seam, missing-frame handling, facial mirroring/loss flags, MHR finger ordering, HTTP validation, local-origin protections and low-frame-rate video sampling through the final display interval.

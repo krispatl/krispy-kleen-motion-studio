@@ -11,7 +11,7 @@ Local motion capture for artists, performers and immersive worlds.
 ![Unity integration](https://img.shields.io/badge/Unity-Humanoid_%2B_blendshapes-dad1aa?style=flat-square&labelColor=202620)
 ![Studio license MIT](https://img.shields.io/badge/Studio_license-MIT-c8cba7?style=flat-square&labelColor=202620)
 
-[Start capturing](#start-capturing) · [Meet the studio](#meet-the-studio) · [Take it to Unity](#take-it-to-unity) · [Credits](#credits)
+[Start capturing](#start-capturing) · [Meet the studio](#meet-the-studio) · [Take it to Unity](#take-it-to-unity) · [Research & deliverables](docs/RESEARCH_AND_DEVELOPMENT.md) · [Credits](#credits)
 
 </div>
 
@@ -22,6 +22,14 @@ Local motion capture for artists, performers and immersive worlds.
 A gesture, a verse, a rehearsal, a character coming to life. **Krispy Kleen Motion Studio** turns webcam recordings and uploaded video into editable skeletal animation and facial expression tracks, with a local browser interface for reviewing and exporting each take.
 
 A project of **Constellation Labs at Espronceda**, created by **Kris Pilcher**. Built for creative practice across performance, mixed reality and interactive worlds, with **Jeru / Lord Lyrical** as its first character integration.
+
+## Experimental R&D at Constellation Labs
+
+This studio grew from an applied research question: **how can recorded human performance become reusable material for artist-led immersive worlds?** Development connected model integration, temporal processing, operator experience and character retargeting, then tested the pipeline against actual recording failures and an authored Unity performance.
+
+The work contributes reusable creative infrastructure and documented engineering findings. It does not introduce a new foundation model or claim benchmarked motion-capture accuracy. Our [research and development report](docs/RESEARCH_AND_DEVELOPMENT.md) documents the process, deliverables, verification, limitations and a narrative suitable for adaptation in grant reporting.
+
+**Research outputs:** local capture prototype · interoperable animation pipeline · Unity integration · reliability fixes and tests · documented Jeru case study · reusable source and setup tools.
 
 ## Meet the studio
 

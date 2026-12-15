@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191d19"/><stop offset="1" stop-color="#0c100e"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#e8d69a"/><stop offset="1" stop-color="#8d9969"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#bfc6ab" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="1280" height="480" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="480" rx="18" fill="url(#grid)"/>
+  <path d="M48 54H90 M48 54V92 M1232 388V426H1190" fill="none" stroke="#b7bb8d" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="80" y="91" fill="#b6c09f" font-size="13" letter-spacing="3">LABORATORI CONSTEL·LACIÓ A ESPRONCEDA</text>
+    <text x="76" y="188" fill="#f1efdf" font-size="68" font-weight="700" letter-spacing="-3">Krispy Kleen</text>
+    <text x="78" y="253" fill="#dfd19b" font-size="54" font-weight="300" letter-spacing="-1">Motion Studio</text>
+    <text x="80" y="310" fill="#b8c0af" font-size="20">Del gest a l’animació.</text>
+    <path d="M80 346H666" stroke="#a5ae88" stroke-opacity=".3"/>
+    <text x="80" y="381" fill="#d5dbc6" font-size="12" letter-spacing="2">VÍDEO / COS / MANS / EXPRESSIONS / UNITY</text>
+    <text x="80" y="426" fill="#84917e" font-size="12" letter-spacing="1">CREAT PER KRIS PILCHER</text>
+  </g>
+  <g transform="translate(925 228)">
+    <ellipse cx="0" cy="183" rx="151" ry="25" fill="none" stroke="#abb884" stroke-opacity=".2"/>
+    <ellipse cx="0" cy="183" rx="104" ry="17" fill="none" stroke="#abb884" stroke-opacity=".2"/>
+    <g fill="none" stroke="#829574" stroke-width="2" opacity=".3" transform="translate(38 3)">
+      <path d="M0 -88L0 -47L-49 -38L-73 7L-101 20M0 -47L47 -38L73 -65L100 -89M0 -47L0 28L-29 46L-40 105L-60 168M0 28L29 46L45 104L69 168"/>
+      <circle cy="-115" r="24"/>
+    </g>
+    <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="M0 -88V-47L-49 -38L-89 -2L-116 39M0 -47L49 -38L88 -70L104 -116M0 -47V28L-29 46L-49 107L-58 168M0 28L29 46L49 107L61 168M-58 168L-80 176M61 168L85 176"/>
+      <circle cy="-115" r="24"/>
+    </g>
+    <g fill="#d9d4a0" stroke="#191d19" stroke-width="3">
+      <circle cy="-47" r="6"/><circle cx="-49" cy="-38" r="6"/><circle cx="49" cy="-38" r="6"/>
+      <circle cx="-89" cy="-2" r="6"/><circle cx="88" cy="-70" r="6"/>
+      <circle cx="-116" cy="39" r="5"/><circle cx="104" cy="-116" r="5"/>
+      <circle cy="28" r="6"/><circle cx="-29" cy="46" r="6"/><circle cx="29" cy="46" r="6"/>
+      <circle cx="-49" cy="107" r="6"/><circle cx="49" cy="107" r="6"/>
+      <circle cx="-58" cy="168" r="5"/><circle cx="61" cy="168" r="5"/>
+    </g>
+    <path d="M-163 -142V-171H-132 M141 -171H172V-142 M172 114V143H150 M-163 114V143H-140" fill="none" stroke="#b7bb8d" stroke-opacity=".45"/>
+  </g>
+</svg>

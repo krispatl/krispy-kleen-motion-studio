@@ -1,3 +1,5 @@
+[![Constellation Labs · Espronceda Institute of Art & Culture · Generalitat de Catalunya, Departament de Cultura](docs/media/institutions.png)](https://www.espronceda.net/constellation-lab/)
+
 <div align="center">
 
 ![Krispy Kleen Motion Studio — Constellation Labs at Espronceda](docs/assets/studio-header.svg)
@@ -21,7 +23,11 @@ Local motion capture for artists, performers and immersive worlds.
 
 A gesture, a verse, a rehearsal, a character coming to life. **Krispy Kleen Motion Studio** turns webcam recordings and uploaded video into editable skeletal animation and facial expression tracks, with a local browser interface for reviewing and exporting each take.
 
-A project of **Constellation Labs at Espronceda**, created by **Kris Pilcher**. Built for creative practice across performance, mixed reality and interactive worlds, with **Jeru / Lord Lyrical** as its first character integration.
+A project of **Constellation Labs at [Espronceda](https://www.espronceda.net/)**, created by **Kris Pilcher**. Built for creative practice across performance, mixed reality and interactive worlds, with **Jeru / Lord Lyrical** as its first character integration.
+
+![The same Jeru performance on a 61-joint skeleton from three angles](docs/media/jeru-motion.gif)
+
+**Jeru in motion** · Four seconds from the full-body take. Follow the wrists in profile to see how far the hands reach toward the viewer.
 
 ## Experimental R&D at Constellation Labs
 

@@ -1,0 +1,40 @@
+# Local performance media and workstation configuration
+/data/
+/models/
+/runtime-path.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+/build/
+/dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Model weights and generated media never belong in source control
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.task
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.npz
+*.apk
+*.exe
+*.zip
+*.log
+.DS_Store
+Thumbs.db
